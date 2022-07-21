@@ -4,5 +4,5 @@
 
 ## Examples
 
-`!tl sv Where do I host my git code?`
+`!tl sv Where do I host my git code?`  
 `!tl sv-en Var hostar jag min git-kod?`
